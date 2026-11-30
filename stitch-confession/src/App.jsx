@@ -7,8 +7,8 @@ const romanticPhrases = [
   "I miss you most",
   "To the moon and back",
   "Tylee",
-  "My little teddy bear",
-  "Forever yours"
+  "Forever yours",
+  "You complete me"
 ];
 
 export default function App() {
@@ -23,7 +23,7 @@ export default function App() {
     if (stage === 'intro') {
       timer = setTimeout(() => {
         setStage('greeting');
-      }, 9000); 
+      }, 8000); // Slightly reduced from 9s to 8s to account for perceived mobile lag
     }
     return () => clearTimeout(timer);
   }, [stage]);
@@ -37,12 +37,11 @@ export default function App() {
     if (stage === 'transition') {
       timer = setTimeout(() => {
         setStage('question');
-      }, 3500);
+      }, 3000); // Reduced from 3.5s to 3s
     }
     return () => clearTimeout(timer);
   }, [stage]);
 
-  // Replay logic
   const handleReplay = () => {
     setStage('intro');
     setRunawayStitch(null);
@@ -86,7 +85,7 @@ export default function App() {
       }
       setRunawayStitch(null);
       isAnimating.current = false;
-    }, 1200);
+    }, 1000); // Reduced from 1200ms to 1000ms
   }, []);
 
   const handleYes = () => {
@@ -104,7 +103,7 @@ export default function App() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 1.5 }}
+            transition={{ duration: 1.2 }} // Slightly faster
           >
             {[...Array(30)].map((_, i) => (
               <div
@@ -130,7 +129,7 @@ export default function App() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0, scale: 1.1, filter: 'blur(10px)' }}
-            transition={{ duration: 1.5 }}
+            transition={{ duration: 1.2 }} // Slightly faster fade out
           >
             <div className="phrases-container">
               {romanticPhrases.map((phrase, index) => (
@@ -144,8 +143,8 @@ export default function App() {
                     scale: [0.8, 1, 1, 0.9]
                   }}
                   transition={{ 
-                    duration: 4, 
-                    delay: index * 1.8, 
+                    duration: 3.5, // Slightly faster float
+                    delay: index * 1.5, // Tighter stagger
                     ease: "easeInOut"
                   }}
                 >
@@ -193,10 +192,10 @@ export default function App() {
           <motion.div
             key="greeting"
             className="stage"
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 20 }} // Reduced from 30
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -30 }}
-            transition={{ duration: 0.5 }}
+            exit={{ opacity: 0, y: -20 }}
+            transition={{ duration: 0.4 }} // Reduced from 0.5
           >
             <p className="neon-text">Hey Cuddle Bug 💕</p>
             <button className="neon-btn" onClick={handleHi}>
@@ -209,10 +208,10 @@ export default function App() {
           <motion.div
             key="transition"
             className="stage"
-            initial={{ opacity: 0, scale: 0.8 }}
+            initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 1.1 }}
-            transition={{ duration: 1 }}
+            exit={{ opacity: 0, scale: 1.05 }}
+            transition={{ duration: 0.8 }} // Reduced from 1
           >
             <p className="neon-text" style={{ fontSize: 'clamp(1.2rem, 4vw, 2rem)' }}>
               I have a question for you...
@@ -224,10 +223,10 @@ export default function App() {
           <motion.div
             key="question"
             className="stage"
-            initial={{ opacity: 0, scale: 0.9 }}
+            initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.9 }}
-            transition={{ duration: 0.5 }}
+            exit={{ opacity: 0, scale: 0.95 }}
+            transition={{ duration: 0.4 }} // Reduced from 0.5
           >
             <div className="stitch-placeholder">👾</div>
             <p className="neon-text" style={{ fontSize: 'clamp(1.3rem, 5vw, 2.2rem)' }}>
@@ -254,9 +253,9 @@ export default function App() {
           <motion.div
             key="success"
             className="stage"
-            initial={{ opacity: 0, scale: 0.5 }}
+            initial={{ opacity: 0, scale: 0.7 }} // Starts slightly larger than 0.5 for speed
             animate={{ opacity: 1, scale: 1 }}
-            transition={{ type: 'spring', stiffness: 200, damping: 15 }}
+            transition={{ type: 'spring', stiffness: 250, damping: 20 }} // Tighter spring
           >
             <p className="success-text">Yay! 🎉💕</p>
             <p className="neon-text" style={{ fontSize: 'clamp(1rem, 3.5vw, 1.5rem)' }}>
@@ -264,11 +263,9 @@ export default function App() {
             </p>
             <div className="stitch-placeholder" style={{ animation: 'bounce 1s infinite' }}>👾</div>
             
-            {/* Replay Button */}
             <button className="neon-btn replay-btn" onClick={handleReplay}>
               Replay 🔄
             </button>
-            
           </motion.div>
         )}
       </AnimatePresence>
@@ -286,7 +283,7 @@ export default function App() {
               rotate: runawayStitch.rotation,
             }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 1.1, ease: 'easeIn' }}
+            transition={{ duration: 0.9, ease: 'easeIn' }} // Reduced from 1.1
           >
             👾
           </motion.div>

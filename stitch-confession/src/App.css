@@ -281,3 +281,34 @@
   color: #0a0012;
   box-shadow: 0 0 30px #00ffcc, 0 0 60px #00ffcc;
 }
+
+/* Add GPU acceleration for mobile performance */
+.stage {
+  /* existing styles... */
+  will-change: transform, opacity, filter;
+}
+
+.neon-rose {
+  /* existing styles... */
+  will-change: filter;
+}
+
+.rose-path {
+  /* existing styles... */
+  will-change: stroke-dashoffset;
+}
+
+.floating-phrase {
+  /* existing styles... */
+  will-change: transform, opacity;
+}
+
+.star {
+  /* existing styles... */
+  will-change: transform, opacity;
+}
+
+.stitch-runaway {
+  /* existing styles... */
+  will-change: transform, opacity;
+}
