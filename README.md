@@ -45,7 +45,7 @@ A Windows desktop application that tracks background system activity.
 A 2D arcade-style shooter game.
 *   **Features:** Player movement, projectile mechanics, collision detection, and progressive difficulty.
 *   **Tech Stack:** Java, JUnit (Testing).
-*   
+*   **[View Source Code](./RetroSpaceShooter)**
 
 ### 💬 Chat Application & CyberGuardian Chatbot
 *   **Chat App (Java):** Real-time messaging with user authentication and persistent history.
