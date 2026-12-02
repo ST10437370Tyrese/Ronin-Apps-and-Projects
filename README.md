@@ -12,25 +12,25 @@ I am a 2nd-year Bachelor of Computer and Information Science student at IIE Emer
 ---
 
 ## 💼 Internship Spotlight: Elevvo Pathways
+
 *During my 1-month remote internship, I shipped production-ready front-end applications, focusing on modern React architecture, strict TypeScript, and responsive UI/UX.*
 
 ### 🗂️ Kanban Job Tracker (Trello Clone)
 A fully functional job application tracker featuring complex drag-and-drop mechanics and zero `any` types.
 *   **Features:** Drag & Drop (dnd-kit), Strict Type Safety (Generics & Interfaces), Light/Dark mode, Real-time search & filtering, CSV data export, and LocalStorage persistence.
 *   **Tech Stack:** React.js, TypeScript, Vite, dnd-kit, Tailwind CSS, React Hook Form.
-*   **https://github.com/ST10437370Tyrese/Ronin-Apps-and-Projects/tree/master/Web-Projects/kanban-job-tracker  ** |
+*   **[💻 View Source Code](./Web-Projects/kanban-job-tracker)**
 
 ### 📊 FreelanceDash (Multi-Page Dashboard)
 A dynamic, fictional dashboard for a freelance client focused on data visualization and state management.
 *   **Features:** Interactive earnings bar chart (Chart.js), dynamic summary cards, CRUD operations via modal forms, Global State management using React Context API, and fully responsive mobile design.
 *   **Tech Stack:** React.js, Vite, React Router, Tailwind CSS, Chart.js.
-*   **https://github.com/ST10437370Tyrese/Ronin-Apps-and-Projects/tree/master/Web-Projects/ronin-dashboard ** | **[Live Demo] https://ronin-apps-and-projects.vercel.app/ **
+*   **[💻 View Source Code](./Web-Projects/ronin-dashboard)** | **[🌐 Live Demo](https://ronin-apps-and-projects.vercel.app/)**
 
 ### ⚡ Nexus Landing Page
 A high-performance, responsive landing page built with Next.js 16, prioritizing speed and modern component architecture.
 *   **Tech Stack:** Next.js 16, React, TypeScript, Tailwind CSS.
-*   **https://github.com/ST10437370Tyrese/Ronin-Apps-and-Projects/tree/master/Web-Projects/nexus-landing ** | ** https://nexus-landing-two-omega.vercel.app/ **
-
+*   **[💻 View Source Code](./Web-Projects/nexus-landing)** | **[🌐 Live Demo](https://nexus-landing-two-omega.vercel.app/)**
 ---
 
 ## 🚀 Featured Personal & Academic Projects
