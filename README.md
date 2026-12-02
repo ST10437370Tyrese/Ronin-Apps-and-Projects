@@ -39,13 +39,13 @@ A high-performance, responsive landing page built with Next.js 16, prioritizing 
 A Windows desktop application that tracks background system activity.
 *   **Features:** Monitors file access, registry changes, and active network connections, presenting data via a clean WinForms interface.
 *   **Tech Stack:** C#, .NET Framework 4.7.2, Windows Forms.
-*   **[View Source Code](./PrivacyMonitor)**
+*   **[View Source Code](https://github.com/ST10437370Tyrese/Ronin-Apps-and-Projects/tree/master/C-Sharp-Projects/PrivacyMonitor)**
 
 ### 🎮 Retro Space Shooter (Java)
 A 2D arcade-style shooter game.
 *   **Features:** Player movement, projectile mechanics, collision detection, and progressive difficulty.
 *   **Tech Stack:** Java, JUnit (Testing).
-*   **[View Source Code](./RetroSpaceShooter)**
+*   **[View Source Code](https://github.com/ST10437370Tyrese/Ronin-Apps-and-Projects/tree/master/C-Sharp-Projects/RetroSpaceShooter)**
 
 ### 💬 Chat Application & CyberGuardian Chatbot
 *   **Chat App (Java):** Real-time messaging with user authentication and persistent history.
